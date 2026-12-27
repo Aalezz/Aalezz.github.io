@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07382a">
+<title>مساعد نظام العمل السعودي</title>
+<meta name="description" content="اسأل عن حقوقك في العمل بكلامك العادي، وشاهد المادة التي تجيبك من نظام العمل السعودي بنصها ورقمها.">
+<meta property="og:title" content="مساعد نظام العمل السعودي">
+<meta property="og:description" content="اسأل بكلامك العادي، وشاهد المادة التي تجيبك من نظام العمل السعودي.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2307382a'/%3E%3Cpath d='M9 9h14M9 15h14M9 21h8' stroke='%23fff' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<div class="bar"><a class="name" href="#" data-t="name"></a><nav><a href="#calc" data-t="navCalc"></a><a href="https://github.com/Aalezz/rag-knowledge-assistant" data-t="navCode"></a><button type="button" id="lang"></button></nav></div>
+<h1 data-t="title"></h1>
+<p class="lead" data-t="lead"></p>
+<form class="ask" id="ask" role="search"><input id="q" type="search" autocomplete="off" maxlength="300" enterkeyhint="search" dir="auto"><button class="main-btn" data-t="ask"></button></form>
+<div class="chips" id="chips"></div>
+</div></header>
+<main>
+<div class="wrap"><article class="answer" id="answer" aria-live="polite" tabindex="-1"></article></div>
+<section class="band" id="proof"><div class="wrap">
+<h2 data-t="proofTitle"></h2>
+<div class="proof"><div><p data-t="proof1"></p><p style="margin-top:12px" data-t="proof2"></p></div>
+<div class="score">
+<div class="row"><span><span data-t="plain"></span><b>49%</b></span><div class="track"><i style="width:49%"></i></div></div>
+<div class="row ours"><span><span data-t="ours"></span><b>81%</b></span><div class="track"><i style="width:81%"></i></div></div>
+<p class="note" style="margin:0" data-t="proofNote"></p>
+</div></div>
+</div></section>
+<section class="band calc" id="calc"><div class="wrap">
+<h2 data-t="calcTitle"></h2><p class="sub" data-t="calcSub"></p>
+<div class="calc-grid">
+<form id="eos"><div class="fields">
+<label class="wide"><span data-t="wage"></span><input name="wage" type="number" inputmode="decimal" min="0" step="any" value="9000"></label>
+<label><span data-t="years"></span><input name="years" type="number" inputmode="numeric" min="0" max="60" step="1" value="4"></label>
+<label><span data-t="months"></span><input name="months" type="number" inputmode="numeric" min="0" max="11" step="1" value="0"></label>
+<label class="wide"><span data-t="reason"></span><select name="reason"><option value="ended"></option><option value="resign"></option><option value="special"></option><option value="article80"></option></select></label>
+</div><p class="note" data-t="calcNote"></p></form>
+<div class="result" id="result" aria-live="polite"></div>
+</div></div></section>
+</main>
+<footer><div class="wrap"><p data-t="disclaimer"></p><p><span data-t="source"></span> <a href="https://www.hrsd.gov.sa/knowledge-centre/decisions-and-regulations/regulation-and-procedures/%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D9%84" data-t="sourceLink"></a></p><p><span data-t="by"></span> <a href="https://aalezz.github.io/">Alezz Aldumaini</a></p></div></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
